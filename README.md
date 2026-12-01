@@ -49,6 +49,7 @@ I am consistently solving problems to improve problem-solving skills and prepare
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0805-split-array-with-same-average](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0805-split-array-with-same-average) |
 | [0877-stone-game](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0877-stone-game) |
+| [1201-ugly-number-iii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -390,6 +391,7 @@ I am consistently solving problems to improve problem-solving skills and prepare
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1201-ugly-number-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Trie
 |  |
@@ -405,6 +407,7 @@ I am consistently solving problems to improve problem-solving skills and prepare
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0300-longest-increasing-subsequence) |
 | [0778-swim-in-rising-water](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0778-swim-in-rising-water) |
+| [1201-ugly-number-iii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1631-path-with-minimum-effort](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1631-path-with-minimum-effort) |
@@ -710,4 +713,24 @@ I am consistently solving problems to improve problem-solving skills and prepare
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Gayathri7841/DSA-java-prep/tree/master/3934-smallest-unique-subarray) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
