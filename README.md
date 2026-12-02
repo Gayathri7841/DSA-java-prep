@@ -118,6 +118,7 @@ I am consistently solving problems to improve problem-solving skills and prepare
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0005-longest-palindromic-substring) |
+| [0042-trapping-rain-water](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0234-palindrome-linked-list) |
@@ -133,6 +134,7 @@ I am consistently solving problems to improve problem-solving skills and prepare
 | [0005-longest-palindromic-substring](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0044-wildcard-matching) |
 | [0062-unique-paths](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0063-unique-paths-ii) |
@@ -212,6 +214,7 @@ I am consistently solving problems to improve problem-solving skills and prepare
 | ------- |
 | [0020-valid-parentheses](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0856-score-of-parentheses) |
@@ -246,6 +249,7 @@ I am consistently solving problems to improve problem-solving skills and prepare
 | [0037-sudoku-solver](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0051-n-queens) |
 | [0063-unique-paths-ii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0063-unique-paths-ii) |
 | [0078-subsets](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0078-subsets) |
@@ -740,4 +744,8 @@ I am consistently solving problems to improve problem-solving skills and prepare
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1201-ugly-number-iii) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
