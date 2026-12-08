@@ -755,4 +755,8 @@ I am consistently solving problems to improve problem-solving skills and prepare
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0042-trapping-rain-water) |
+## Database
+|  |
+| ------- |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 <!---LeetCode Topics End-->
