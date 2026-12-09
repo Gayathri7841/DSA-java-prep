@@ -761,4 +761,5 @@ I am consistently solving problems to improve problem-solving skills and prepare
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0596-classes-with-at-least-5-students](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0596-classes-with-at-least-5-students) |
 | [0607-sales-person](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0607-sales-person) |
+| [0610-triangle-judgement](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0610-triangle-judgement) |
 <!---LeetCode Topics End-->
