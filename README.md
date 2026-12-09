@@ -763,4 +763,5 @@ I am consistently solving problems to improve problem-solving skills and prepare
 | [0607-sales-person](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0607-sales-person) |
 | [0610-triangle-judgement](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0610-triangle-judgement) |
 | [0620-not-boring-movies](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0620-not-boring-movies) |
+| [3570-find-books-with-no-available-copies](https://github.com/Gayathri7841/DSA-java-prep/tree/master/3570-find-books-with-no-available-copies) |
 <!---LeetCode Topics End-->
