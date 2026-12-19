@@ -773,5 +773,6 @@ I am consistently solving problems to improve problem-solving skills and prepare
 | [0620-not-boring-movies](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0627-swap-sex-of-employees) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
+| [1068-product-sales-analysis-i](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1068-product-sales-analysis-i) |
 | [3570-find-books-with-no-available-copies](https://github.com/Gayathri7841/DSA-java-prep/tree/master/3570-find-books-with-no-available-copies) |
 <!---LeetCode Topics End-->
