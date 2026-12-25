@@ -48,6 +48,7 @@ I am consistently solving problems to improve problem-solving skills and prepare
 | [0062-unique-paths](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0070-climbing-stairs) |
 | [0282-expression-add-operators](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -783,4 +784,8 @@ I am consistently solving problems to improve problem-solving skills and prepare
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1068-product-sales-analysis-i](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1068-product-sales-analysis-i) |
 | [3570-find-books-with-no-available-copies](https://github.com/Gayathri7841/DSA-java-prep/tree/master/3570-find-books-with-no-available-copies) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
