@@ -52,6 +52,7 @@ I am consistently solving problems to improve problem-solving skills and prepare
 | [0368-largest-divisible-subset](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0672-bulb-switcher-ii) |
 | [0805-split-array-with-same-average](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0805-split-array-with-same-average) |
 | [0877-stone-game](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1201-ugly-number-iii) |
@@ -358,6 +359,7 @@ I am consistently solving problems to improve problem-solving skills and prepare
 | [0078-subsets](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0090-subsets-ii) |
 | [0389-find-the-difference](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0672-bulb-switcher-ii) |
 | [0805-split-array-with-same-average](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0805-split-array-with-same-average) |
 | [0980-unique-paths-iii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0980-unique-paths-iii) |
 | [1755-closest-subsequence-sum](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1755-closest-subsequence-sum) |
@@ -374,6 +376,7 @@ I am consistently solving problems to improve problem-solving skills and prepare
 | [0210-course-schedule-ii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0210-course-schedule-ii) |
 | [0399-evaluate-division](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0743-network-delay-time) |
@@ -517,6 +520,7 @@ I am consistently solving problems to improve problem-solving skills and prepare
 | [0399-evaluate-division](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0399-evaluate-division) |
 | [0542-01-matrix](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0743-network-delay-time) |
