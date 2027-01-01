@@ -435,6 +435,7 @@ I am consistently solving problems to improve problem-solving skills and prepare
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0300-longest-increasing-subsequence) |
 | [0778-swim-in-rising-water](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0778-swim-in-rising-water) |
 | [1201-ugly-number-iii](https://github.com/Gayathri7841/DSA-java-prep/tree/master/1201-ugly-number-iii) |
@@ -792,4 +793,8 @@ I am consistently solving problems to improve problem-solving skills and prepare
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Gayathri7841/DSA-java-prep/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
